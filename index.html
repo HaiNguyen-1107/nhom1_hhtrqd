@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduNet Decision Hub - Giải Pháp Mạng Thông Minh Cho Giáo Dục 4.0</title>
+    <meta name="description"
+        content="Nền tảng phân tích và ra quyết định thông minh giúp các trường học lựa chọn giải pháp mạng LAN, WLAN và gói cước Internet tối ưu nhất với công nghệ AI tiên tiến." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">🌐</div>
+                <div class="logo-text">
+                    <span class="logo-name">EduNet</span>
+                    <span class="logo-sub">Decision Hub</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active">Trang Chủ</a>
+                <a href="#features" class="nav-link">Giải Pháp</a>
+                <a href="#comparison" class="nav-link">So Sánh</a>
+                <a href="#tools" class="nav-link">Công Cụ</a>
+                <a href="#contact" class="nav-link">Liên Hệ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Tìm kiếm">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </button>
+                <button class="icon-btn notif-btn" aria-label="Thông báo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                    </svg>
+                    <span class="notif-badge"></span>
+                </button>
+                <a href="#tools" class="cta-btn" id="ctaBtn">Bắt Đầu Phân Tích ↗</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-particles" id="particles"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+
+
+                <h1 class="hero-title animate-fade-up" style="animation-delay:0.1s">
+                    Giải Pháp Mạng<br />
+                    <span class="gradient-text">Thông Minh</span> Cho<br />
+                    Giáo Dục 4.0
+                </h1>
+
+                <p class="hero-desc animate-fade-up" style="animation-delay:0.2s">
+                    Nền tảng phân tích và ra quyết định thông minh giúp các trường học lựa chọn giải pháp mạng LAN, WLAN
+                    và gói cước Internet tối ưu nhất với công nghệ AI tiên tiến.
+                </p>
+
+                <div class="hero-buttons animate-fade-up" style="animation-delay:0.3s">
+                    <a href="#tools" class="btn-primary" id="exploreBtn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                        </svg>
+                        Khám Phá Ngay
+                    </a>
+                    <a href="#demo" class="btn-secondary" id="demoBtn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <polygon points="10 8 16 12 10 16 10 8" />
+                        </svg>
+                        Xem Demo
+                    </a>
+                </div>
+
+                <div class="hero-stats animate-fade-up" style="animation-delay:0.4s">
+                    <div class="stat-item">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Trường Học</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-label">Hỗ Trợ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual animate-fade-up" style="animation-delay:0.2s">
+                <div class="hero-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+                        alt="Network Visualization" class="hero-img" id="heroImg" />
+                    <div class="float-card card-bandwidth">
+                        <div class="float-card-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                            </svg>
+                        </div>
+                        <div class="float-card-info">
+                            <span class="float-card-label">Bandwidth</span>
+                            <span class="float-card-value">1 Gbps</span>
+                        </div>
+                    </div>
+                    <div class="float-card card-latency">
+                        <div class="float-card-icon latency-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                        </div>
+                        <div class="float-card-info">
+                            <span class="float-card-label">Latency</span>
+                            <span class="float-card-value">5ms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down" id="scrollDown">
+            <span>CUỘN XUỐNG</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES SECTION ===== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">TÍNH NĂNG NỔI BẬT</div>
+                <h2 class="section-title">Tất Cả Trong Một 🎯 Nền Tảng</h2>
+                <p class="section-desc">Giải pháp toàn diện giúp các trường học đưa ra quyết định thông minh về hạ tầng
+                    mạng</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card" id="featureCard1">
+                    <div class="feature-img-wrap teal-bg">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80"
+                            alt="AI Decision Engine" class="feature-img" />
+                    </div>
+                    <div class="feature-body">
+                        <h3 class="feature-title">AI Decision Engine</h3>
+                        <p class="feature-desc">Công nghệ AI phân tích nhu cầu và đề xuất giải pháp mạng tối ưu cho từng
+                            trường học</p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card" id="featureCard2">
+                    <div class="feature-img-wrap purple-bg">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80"
+                            alt="So Sánh Thông Minh" class="feature-img" />
+                    </div>
+                    <div class="feature-body">
+                        <h3 class="feature-title">So Sánh Thông Minh</h3>
+                        <p class="feature-desc">So sánh chi tiết các gói cước Internet và giải pháp mạng từ nhiều nhà
+                            cung cấp <span class="link-yellow">pháp mạng từ nhiều nhà cung cấp</span></p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 3 - Highlighted -->
+                <div class="feature-card feature-card--active" id="featureCard3">
+                    <div class="feature-img-wrap green-bg">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                            alt="Báo Cáo Tức Thì" class="feature-img" />
+                    </div>
+                    <div class="feature-body">
+                        <h3 class="feature-title">Báo Cáo Tức Thì</h3>
+                        <p class="feature-desc">Tạo báo cáo phân tích chi tiết và đề xuất giải pháp trong vài phút</p>
+                        <a href="#" class="feature-arrow" aria-label="Xem thêm">→</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-cta">
+                <a href="#" class="btn-dark" id="exploreAllBtn">Khám Phá Tất Cả Tính Năng →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TOOL / QUIZ SECTION ===== -->
+    <section class="tools" id="tools">
+        <div class="container">
+            <div class="section-header light">
+                <div class="section-badge cyan">CÔNG CỤ THÔNG MINH</div>
+                <h2 class="section-title light">
+                    Tìm Giải Pháp Phù Hợp Trong <span class="highlight-cyan">3 Phút</span>
+                </h2>
+                <p class="section-desc light">Trả lời vài câu hỏi đơn giản và nhận được đề xuất giải pháp mạng tối ưu
+                    cho trường học của bạn</p>
+            </div>
+
+            <div class="quiz-wrapper" id="quizWrapper">
+                <!-- Step Indicators -->
+                <div class="steps-bar">
+                    <div class="step active" id="step1Indicator">
+                        <div class="step-icon">🏫</div>
+                        <span>Loại Trường</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" id="step2Indicator">
+                        <div class="step-icon">👥</div>
+                        <span>Quy Mô</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" id="step3Indicator">
+                        <div class="step-icon">💰</div>
+                        <span>Ngân Sách</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" id="step4Indicator">
+                        <div class="step-icon">ℹ️</div>
+                        <span>Vấn Đề</span>
+                    </div>
+                </div>
+
+                <!-- Quiz Content -->
+                <div class="quiz-content">
+
+                    <!-- Step 1 -->
+                    <div class="quiz-step active" id="quizStep1">
+                        <h3 class="quiz-question">Trường học của bạn thuộc loại nào?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" id="opt-tieuhoc"
+                                onclick="selectOption(this,'school','tieuhoc')">
+                                <span class="opt-icon">📖</span>
+                                <span>Tiểu Học</span>
+                            </button>
+                            <button class="quiz-option" id="opt-thcs" onclick="selectOption(this,'school','thcs')">
+                                <span class="opt-icon">📚</span>
+                                <span>THCS</span>
+                            </button>
+                            <button class="quiz-option" id="opt-thpt" onclick="selectOption(this,'school','thpt')">
+                                <span class="opt-icon">🎓</span>
+                                <span>THPT</span>
+                            </button>
+                            <button class="quiz-option" id="opt-daihoc" onclick="selectOption(this,'school','daihoc')">
+                                <span class="opt-icon">🏛️</span>
+                                <span>Đại Học</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="quiz-step" id="quizStep2">
+                        <h3 class="quiz-question">Quy mô trường học của bạn?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" id="opt-nho" onclick="selectOption(this,'size','nho')">
+                                <span class="opt-icon">🏠</span>
+                                <span>Nhỏ (&lt;500 HS)</span>
+                            </button>
+                            <button class="quiz-option" id="opt-vua" onclick="selectOption(this,'size','vua')">
+                                <span class="opt-icon">🏢</span>
+                                <span>Vừa (500-2000)</span>
+                            </button>
+                            <button class="quiz-option" id="opt-lon" onclick="selectOption(this,'size','lon')">
+                                <span class="opt-icon">🏗️</span>
+                                <span>Lớn (&gt;2000 HS)</span>
+                            </button>
+                            <button class="quiz-option" id="opt-dalop" onclick="selectOption(this,'size','dalop')">
+                                <span class="opt-icon">🏫</span>
+                                <span>Đa Cơ Sở</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="quiz-step" id="quizStep3">
+                        <h3 class="quiz-question">Ngân sách đầu tư hạ tầng mạng?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" id="opt-budget1" onclick="selectOption(this,'budget','b1')">
+                                <span class="opt-icon">💵</span>
+                                <span>&lt; 50 Triệu</span>
+                            </button>
+                            <button class="quiz-option" id="opt-budget2" onclick="selectOption(this,'budget','b2')">
+                                <span class="opt-icon">💴</span>
+                                <span>50 - 200 Triệu</span>
+                            </button>
+                            <button class="quiz-option" id="opt-budget3" onclick="selectOption(this,'budget','b3')">
+                                <span class="opt-icon">💶</span>
+                                <span>200 - 500 Triệu</span>
+                            </button>
+                            <button class="quiz-option" id="opt-budget4" onclick="selectOption(this,'budget','b4')">
+                                <span class="opt-icon">💷</span>
+                                <span>&gt; 500 Triệu</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="quiz-step" id="quizStep4">
+                        <h3 class="quiz-question">Vấn đề hiện tại của trường bạn?</h3>
+                        <div class="quiz-options">
+                            <button class="quiz-option" id="opt-speed" onclick="selectOption(this,'issue','speed')">
+                                <span class="opt-icon">⚡</span>
+                                <span>Tốc Độ Chậm</span>
+                            </button>
+                            <button class="quiz-option" id="opt-coverage"
+                                onclick="selectOption(this,'issue','coverage')">
+                                <span class="opt-icon">📡</span>
+                                <span>Mất Sóng WiFi</span>
+                            </button>
+                            <button class="quiz-option" id="opt-security"
+                                onclick="selectOption(this,'issue','security')">
+                                <span class="opt-icon">🔒</span>
+                                <span>Bảo Mật Yếu</span>
+                            </button>
+                            <button class="quiz-option" id="opt-cost" onclick="selectOption(this,'issue','cost')">
+                                <span class="opt-icon">💰</span>
+                                <span>Chi Phí Cao</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="quiz-nav">
+                    <button class="btn-quiz-back" id="quizBack" onclick="prevStep()" style="visibility:hidden">
+                        ← Quay Lại
+                    </button>
+                    <button class="btn-quiz-next" id="quizNext" onclick="nextStep()">
+                        Tiếp Theo →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG SECTION ===== -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge purple">TÀI NGUYÊN HỮU ÍCH</div>
+                <h2 class="section-title">Kiến Thức &amp; Cập Nhật</h2>
+                <p class="section-desc">Khám phá các bài viết, hướng dẫn và nghiên cứu mới nhất về hạ tầng mạng giáo dục
+                </p>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Blog Card 1 -->
+                <div class="blog-card" id="blogCard1">
+                    <div class="blog-img-wrap">
+                        <span class="blog-tag">Hướng Dẫn</span>
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&q=80"
+                            alt="LAN Network" class="blog-img" />
+                    </div>
+                    <div class="blog-body">
+                        <h3 class="blog-title">Cách Chọn Giải Pháp Mạng LAN Phù Hợp Cho Trường Học</h3>
+                        <p class="blog-excerpt">Tìm hiểu các yếu tố quan trọng khi lựa chọn hạ tầng mạng LAN cho môi
+                            trường giáo dục hiện đại...</p>
+                        <div class="blog-tags">
+                            <span class="tag-pill">LAN</span>
+                            <span class="tag-pill">Hướng dẫn</span>
+                        </div>
+                        <div class="blog-meta">
+                            <div class="author-avatar" style="background:#4f46e5">N</div>
+                            <div class="blog-meta-info">
+                                <span class="blog-author">Nguyễn Văn A</span>
+                                <span class="blog-date">15 Tháng 1, 2025</span>
+                            </div>
+                            <span class="blog-read">⏱ 5 phút đọc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 2 -->
+                <div class="blog-card" id="blogCard2">
+                    <div class="blog-img-wrap">
+                        <span class="blog-tag">So Sánh</span>
+                        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=500&q=80"
+                            alt="WLAN vs LAN" class="blog-img" />
+                    </div>
+                    <div class="blog-body">
+                        <h3 class="blog-title">WLAN vs LAN: Giải Pháp Nào Tốt Hơn Cho Trường Học?</h3>
+                        <p class="blog-excerpt">Phân tích chi tiết ưu nhược điểm của mỗi loại mạng và không gian ứng
+                            dụng trong môi trường giáo dục...</p>
+                        <div class="blog-tags">
+                            <span class="tag-pill">WLAN</span>
+                            <span class="tag-pill">So sánh</span>
+                        </div>
+                        <div class="blog-meta">
+                            <div class="author-avatar" style="background:#0ea5e9">T</div>
+                            <div class="blog-meta-info">
+                                <span class="blog-author">Trần Thị B</span>
+                                <span class="blog-date">12 Tháng 1, 2025</span>
+                            </div>
+                            <span class="blog-read">⏱ 7 phút đọc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 3 - Highlighted -->
+                <div class="blog-card blog-card--highlight" id="blogCard3">
+                    <div class="blog-img-wrap">
+                        <span class="blog-tag research">Nghiên Cứu</span>
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&q=80"
+                            alt="Xu Hướng Hạ Tầng" class="blog-img" />
+                    </div>
+                    <div class="blog-body">
+                        <h3 class="blog-title" style="color:#fff">Xu Hướng Hạ Tầng Mạng Giáo Dục 2025</h3>
+                        <p class="blog-excerpt" style="color:rgba(255,255,255,0.75)">Khám phá các công nghệ mạng mới
+                            nhất đang được áp dụng trong các trường học tiên tiến...</p>
+                        <div class="blog-tags">
+                            <span class="tag-pill white-tag">Xu hướng</span>
+                            <span class="tag-pill white-tag">Nghiên cứu</span>
+                        </div>
+                        <div class="blog-meta">
+                            <div class="author-avatar" style="background:#10b981">L</div>
+                            <div class="blog-meta-info">
+                                <span class="blog-author" style="color:#e2e8f0">Lê Văn C</span>
+                                <span class="blog-date" style="color:rgba(255,255,255,0.5)">15 Tháng 1, 2025</span>
+                            </div>
+                            <span class="blog-read" style="color:rgba(255,255,255,0.6)">⏱ 10 phút đọc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 4 -->
+                <div class="blog-card" id="blogCard4">
+                    <div class="blog-img-wrap">
+                        <span class="blog-tag">Case Study</span>
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&q=80"
+                            alt="THPT ABC" class="blog-img" />
+                    </div>
+                    <div class="blog-body">
+                        <h3 class="blog-title">Trường THPT ABC Nâng Cấp Hạ Tầng Mạng Thành Công</h3>
+                        <p class="blog-excerpt">Câu chuyện thực tế về việc triển khai giải pháp mạng toàn diện tại một
+                            trường THPT lớn...</p>
+                        <div class="blog-tags">
+                            <span class="tag-pill">Case Study</span>
+                            <span class="tag-pill">Thành công</span>
+                        </div>
+                        <div class="blog-meta">
+                            <div class="author-avatar" style="background:#f59e0b">P</div>
+                            <div class="blog-meta-info">
+                                <span class="blog-author">Phạm Thị D</span>
+                                <span class="blog-date">5 Tháng 1, 2025</span>
+                            </div>
+                            <span class="blog-read">⏱ 8 phút đọc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 5 -->
+                <div class="blog-card" id="blogCard5">
+                    <div class="blog-img-wrap">
+                        <span class="blog-tag tech">Công Nghệ</span>
+                        <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=500&q=80"
+                            alt="AI Giáo dục" class="blog-img" />
+                    </div>
+                    <div class="blog-body">
+                        <h3 class="blog-title">AI Trong Quản Lý Mạng Giáo Dục: Tương Lai Đã Đến</h3>
+                        <p class="blog-excerpt">Cách trí tuệ nhân tạo đang thay đổi cách chúng ta quản lý và tối ưu hóa
+                            mạng trường học...</p>
+                        <div class="blog-tags">
+                            <span class="tag-pill">AI</span>
+                            <span class="tag-pill">Công nghệ</span>
+                        </div>
+                        <div class="blog-meta">
+                            <div class="author-avatar" style="background:#8b5cf6">H</div>
+                            <div class="blog-meta-info">
+                                <span class="blog-author">Hoàng Văn C</span>
+                                <span class="blog-date">5 Tháng 1, 2025</span>
+                            </div>
+                            <span class="blog-read">⏱ 6 phút đọc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 6 -->
+                <div class="blog-card" id="blogCard6">
+                    <div class="blog-img-wrap">
+                        <span class="blog-tag security">Bảo Mật</span>
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500&q=80"
+                            alt="Bảo mật mạng" class="blog-img" />
+                    </div>
+                    <div class="blog-body">
+                        <h3 class="blog-title">Bảo Mật Mạng Trường Học: 10 Điều Cần Biết</h3>
+                        <p class="blog-excerpt">Hướng dẫn toàn diện về các biện pháp bảo mật mạng cần thiết để bảo vệ
+                            mạng trường học...</p>
+                        <div class="blog-tags">
+                            <span class="tag-pill">Bảo mật</span>
+                            <span class="tag-pill">Hướng dẫn</span>
+                        </div>
+                        <div class="blog-meta">
+                            <div class="author-avatar" style="background:#ef4444">V</div>
+                            <div class="blog-meta-info">
+                                <span class="blog-author">Vũ Thị F</span>
+                                <span class="blog-date">1 Tháng 1, 2025</span>
+                            </div>
+                            <span class="blog-read">⏱ 9 phút đọc</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-cta">
+                <button class="btn-outline-dark" id="viewMoreBtn">Xem Thêm Bài Viết ↓</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <!-- Brand & Newsletter -->
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">🌐</div>
+                        <div class="logo-text">
+                            <span class="logo-name">EduNet</span>
+                            <span class="logo-sub">Decision Hub</span>
+                        </div>
+                    </a>
+                    <h4 class="footer-slogan">Nhận Tin Công Nghệ</h4>
+                    <p class="footer-desc">Cập nhật xu hướng mạng giáo dục và các giải pháp công nghệ mới nhất</p>
+                    <div class="newsletter-form">
+                        <div class="input-wrap">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 4H2l8 7.46L22 4z" />
+                                <path d="M2 4v16h20V4" />
+                            </svg>
+                            <input type="email" placeholder="Email của bạn" id="emailInput" />
+                        </div>
+                        <button class="btn-newsletter" id="newsletterBtn">Đăng Ký →</button>
+                    </div>
+                </div>
+
+                <!-- Giải Pháp -->
+                <div class="footer-col">
+                    <h5 class="footer-heading">GIẢI PHÁP</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Mạng LAN</a></li>
+                        <li><a href="#">Mạng WLAN</a></li>
+                        <li><a href="#">Gói Cước Internet</a></li>
+                        <li><a href="#">Tư Vấn Tổng Thể</a></li>
+                    </ul>
+                </div>
+
+                <!-- Công Cụ -->
+                <div class="footer-col">
+                    <h5 class="footer-heading">CÔNG CỤ</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">So Sánh Gói Cước</a></li>
+                        <li><a href="#">Tính Toán Băng Thông</a></li>
+                        <li><a href="#">Đánh Giá Hạ Tầng</a></li>
+                        <li><a href="#">ROI Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Liên Hệ -->
+                <div class="footer-col">
+                    <h5 class="footer-heading">LIÊN HỆ</h5>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.06 6.06l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.04z" />
+                            </svg>
+                            1900-XXXX
+                        </li>
+                        <li>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M22 4H2l8 7.46L22 4z" />
+                                <path d="M2 4v16h20V4" />
+                            </svg>
+                            support@edunet.vn
+                        </li>
+                    </ul>
+                    <div class="footer-address">
+                        <p>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            ĐỊA CHỈ
+                        </p>
+                        <span>123 Đường Công Nghệ,<br />Quận 1, TP. Hồ Chí Minh</span>
+                    </div>
+                    <div class="footer-socials">
+                        <a href="#" class="social-btn" aria-label="Facebook" id="fbBtn">f</a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn" id="liBtn">in</a>
+                        <a href="#" class="social-btn" aria-label="YouTube" id="ytBtn">▶</a>
+                        <a href="#" class="social-btn" aria-label="Twitter/X" id="xBtn">✕</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copy">Facebook &nbsp;|&nbsp; LinkedIn &nbsp;|&nbsp; YouTube &nbsp;|&nbsp; Twitter
+                    &nbsp;&nbsp;©&nbsp; 2025 EduNet Decision Hub. Bản quyền thuộc về Công Ty TNHH Giải Pháp Giáo Dục</p>
+                <div class="footer-legal">
+                    <a href="#">Chính Sách Bảo Mật</a>
+                    <a href="#">Điều Khoản Sử Dụng</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Ký - EduNet Decision Hub</title>
+    <meta name="description" content="Tạo tài khoản EduNet - Tham gia cùng hàng trăm trường học trên toàn quốc" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="auth.css" />
+</head>
+
+<body>
+    <div class="auth-bg" id="authBg">
+        <div class="particles" id="particles"></div>
+
+        <div class="auth-wrapper">
+            <!-- LEFT PANEL -->
+            <div class="auth-left">
+                <!-- Logo -->
+                <div class="auth-logo">
+                    <div class="logo-icon-box">🌐</div>
+                    <div class="logo-text-box">
+                        <span class="logo-name">EduNet</span>
+                        <span class="logo-sub">DECISION HUB</span>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="auth-hero-img-wrap">
+                    <span class="hero-badge top-right">👤 Đăng ký miễn phí</span>
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80" alt="Join EduNet"
+                        class="auth-hero-img" />
+                    <span class="hero-badge bottom-left">🚀 Bắt đầu ngay hôm nay</span>
+                </div>
+
+                <!-- Tagline -->
+                <div class="auth-tagline">
+                    <h2>Tham Gia Cộng Đồng</h2>
+                    <h2 class="cyan-text">500+ Trường Học</h2>
+                    <p>Đăng ký để nhận tư vấn giải pháp mạng LAN, WLAN và gói cước Internet tối ưu nhất cho trường bạn.
+                    </p>
+                </div>
+
+                <!-- Feature List -->
+                <div class="auth-features">
+                    <div class="auth-feature-item">
+                        <div class="feature-icon-sm cyan">🤖</div>
+                        <span>Phân tích AI thông minh</span>
+                    </div>
+                    <div class="auth-feature-item">
+                        <div class="feature-icon-sm purple">⚡</div>
+                        <span>So sánh gói cước tức thì</span>
+                    </div>
+                    <div class="auth-feature-item">
+                        <div class="feature-icon-sm teal">🎯</div>
+                        <span>Hỗ trợ chuyên gia 24/7</span>
+                    </div>
+                    <div class="auth-feature-item">
+                        <div class="feature-icon-sm green">🔒</div>
+                        <span>Bảo mật dữ liệu tuyệt đối</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT PANEL - REGISTER FORM -->
+            <div class="auth-right">
+                <div class="auth-card">
+                    <div class="auth-card-header">
+                        <h1 class="auth-title">Tạo Tài Khoản</h1>
+                        <p class="auth-subtitle">Tham gia cùng hàng trăm trường học trên toàn quốc</p>
+                    </div>
+
+                    <!-- Step Indicator -->
+                    <div class="reg-steps">
+                        <div class="reg-step active" id="regStep1Ind">
+                            <div class="reg-step-num">1</div>
+                            <span>Thông tin cá nhân</span>
+                        </div>
+                        <div class="reg-step-divider"></div>
+                        <div class="reg-step" id="regStep2Ind">
+                            <div class="reg-step-num">2</div>
+                            <span>Thông tin trường học</span>
+                        </div>
+                    </div>
+
+                    <!-- STEP 1 -->
+                    <form class="auth-form" id="regStep1Form">
+                        <div class="form-group">
+                            <label class="form-label" for="fullName">Họ và tên</label>
+                            <div class="input-group">
+                                <span class="input-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                        <circle cx="12" cy="7" r="4" />
+                                    </svg>
+                                </span>
+                                <input type="text" id="fullName" class="form-input" placeholder="Nguyễn Văn A"
+                                    required />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="regEmail">Email</label>
+                            <div class="input-group">
+                                <span class="input-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M22 4H2l8 7.46L22 4z" />
+                                        <path d="M2 4v16h20V4" />
+                                    </svg>
+                                </span>
+                                <input type="email" id="regEmail" class="form-input" placeholder="example@school.edu.vn"
+                                    required />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Số điện thoại</label>
+                            <div class="input-group">
+                                <span class="input-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.06 6.06l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.04z" />
+                                    </svg>
+                                </span>
+                                <input type="tel" id="phone" class="form-input" placeholder="0912 345 678" />
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn-auth" id="nextBtn" onclick="goStep2()">
+                            Tiếp Theo →
+                        </button>
+                    </form>
+
+                    <!-- STEP 2 -->
+                    <form class="auth-form" id="regStep2Form" style="display:none" onsubmit="handleRegister(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="schoolName">Tên trường</label>
+                            <div class="input-group">
+                                <span class="input-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                        <polyline points="9 22 9 12 15 12 15 22" />
+                                    </svg>
+                                </span>
+                                <input type="text" id="schoolName" class="form-input"
+                                    placeholder="Trường THPT Nguyễn Du" required />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="schoolType">Loại trường</label>
+                            <div class="input-group">
+                                <span class="input-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                                    </svg>
+                                </span>
+                                <select id="schoolType" class="form-input form-select" required>
+                                    <option value="">Chọn loại trường...</option>
+                                    <option value="tieuhoc">Tiểu Học</option>
+                                    <option value="thcs">THCS</option>
+                                    <option value="thpt">THPT</option>
+                                    <option value="daihoc">Đại Học / Cao Đẳng</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="regPassword">Mật khẩu</label>
+                            <div class="input-group">
+                                <span class="input-icon">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" />
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                    </svg>
+                                </span>
+                                <input type="password" id="regPassword" class="form-input"
+                                    placeholder="Tối thiểu 8 ký tự" required />
+                                <button type="button" class="toggle-pw" onclick="togglePassword('regPassword', this)"
+                                    aria-label="Hiện mật khẩu">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                        <circle cx="12" cy="12" r="3" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <!-- Password strength bar -->
+                            <div class="pw-strength" id="pwStrength">
+                                <div class="pw-bar" id="pwBar"></div>
+                            </div>
+                            <span class="pw-label" id="pwLabel"></span>
+                        </div>
+
+                        <div class="form-row-btns">
+                            <button type="button" class="btn-auth-back" onclick="goStep1()">← Quay lại</button>
+                            <button type="submit" class="btn-auth flex-1" id="registerBtn">Tạo Tài Khoản</button>
+                        </div>
+                    </form>
+
+                    <!-- Switch -->
+                    <p class="auth-switch">Đã có tài khoản? <a href="login.html" class="auth-link">Đăng nhập</a></p>
+
+                    <!-- Trust badges -->
+                    <div class="trust-badges three-col">
+                        <div class="trust-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06b6d4"
+                                stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            <div>
+                                <span class="trust-title">Bảo Mật SSL</span>
+                                <span class="trust-sub">256-bit</span>
+                            </div>
+                        </div>
+                        <div class="trust-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6"
+                                stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                            <div>
+                                <span class="trust-title">500+ Trường</span>
+                                <span class="trust-sub">Tin dùng</span>
+                            </div>
+                        </div>
+                        <div class="trust-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <div>
+                                <span class="trust-title">Hỗ Trợ</span>
+                                <span class="trust-sub">24/7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+
+</html>
